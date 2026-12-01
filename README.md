@@ -12,7 +12,7 @@ Scorecard](https://api.securityscorecards.dev/projects/github.com/NodeSecure/rep
 
 </div>
 
-This project is designed to generate periodic security reports in both HTML and PDF formats. It leverages the [@nodesecure/scanner](https://github.com/NodeSecure/scanner) to retrieve all necessary data.
+This project is designed to generate periodic security reports in both HTML hhh and PDF formats. It leverages the [@nodesecure/scanner](https://github.com/NodeSecure/scanner) to retrieve all necessary data.
 
 |               Screen1                |               Screen2                |
 | :----------------------------------: | :----------------------------------: |
